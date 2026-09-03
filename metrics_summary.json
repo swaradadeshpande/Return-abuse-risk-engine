@@ -1,0 +1,41 @@
+{
+  "split": {
+    "train": 1200,
+    "val": 400,
+    "test": 400,
+    "seed": 42
+  },
+  "flag_threshold": 0.12,
+  "avg_return_item_value": 1699.02,
+  "assumptions": {
+    "customer_ltv_loss": 800,
+    "manual_review_cost": 40
+  },
+  "ml": {
+    "precision": 0.471,
+    "recall": 0.717,
+    "f1": 0.569,
+    "roc_auc": 0.832,
+    "TP": 33,
+    "FP": 37,
+    "FN": 13,
+    "TN": 317,
+    "fraud_loss_saved": 56068.0,
+    "fp_friction_cost": 31080,
+    "fn_loss": 22087.0,
+    "net_margin_saved": 2900.0
+  },
+  "rule_baseline": {
+    "precision": 0.543,
+    "recall": 0.543,
+    "f1": 0.543,
+    "TP": 25,
+    "FP": 21,
+    "FN": 21,
+    "TN": 333,
+    "fraud_loss_saved": 42475.0,
+    "fp_friction_cost": 17640,
+    "fn_loss": 35679.0,
+    "net_margin_saved": -10844.0
+  }
+}
