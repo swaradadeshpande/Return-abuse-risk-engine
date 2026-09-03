@@ -92,7 +92,6 @@ python3 explainability_agent.py # -> demo: scores 8 sample cases and prints stru
 ```
 
 ## Run — the app
-
 Two processes, two terminals:
 
 ```bash
@@ -153,7 +152,6 @@ is in `eval_report.md`.
   `fallback_template`).
 
 ## Known limitations (stated honestly, not hidden)
-
 - Trained on **synthetic** data with injected abuse patterns, since Razorpay
   test-mode data has no fraud/abuse labels. See `generate_data.py` for
   exactly how patterns were injected and how realistic the injected base
@@ -171,7 +169,6 @@ is in `eval_report.md`.
   has no probability calibration and can't be threshold-tuned.
 
 ## Financial assumptions
-
 Stated explicitly in `metrics_utils.py` since they drive the headline
 number: ₹800 estimated customer-lifetime-value loss per false positive
 (friction cost), ₹40 manual review cost per flagged case, and the average
