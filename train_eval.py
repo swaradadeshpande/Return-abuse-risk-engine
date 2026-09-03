@@ -166,7 +166,7 @@ def main():
                  "not a real alternative.")
 
     report = "\n".join(lines)
-    with open("eval_report.md", "w") as f:
+    with open("eval_report.md", "w", encoding="utf-8") as f:
         f.write(report)
 
     with open("metrics_summary.json", "w") as f:
