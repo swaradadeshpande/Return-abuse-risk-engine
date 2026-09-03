@@ -1,7 +1,5 @@
 # Return-Abuse & First-Party Fraud Risk Scorer
 
-**Razorpay AI Buildathon — Track 2: AI Risk Manager — Option B**
-
 Stops e-commerce merchants from losing margin to return-policy abuse (wardrobing,
 empty-box claims, serial returning, first-party fraud) with an explainable,
 gated risk engine — never a silent auto-reject.
