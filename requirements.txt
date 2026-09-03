@@ -1,0 +1,12 @@
+pandas
+numpy
+faker
+scikit-learn
+xgboost
+shap
+anthropic
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests

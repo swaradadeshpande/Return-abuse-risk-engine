@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+venv/
+.venv/
+*.egg-info/
+uvicorn.log
+streamlit.log
+.streamlit/
+.ipynb_checkpoints/
